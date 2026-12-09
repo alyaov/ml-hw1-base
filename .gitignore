@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+profile_train.html
+duplicate_train_rows.csv
+.DS_Store
