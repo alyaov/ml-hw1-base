@@ -1,10 +1,12 @@
 numpy==2.3.5
 pandas==2.3.3
 scikit-learn==1.10.0
-matplotlib==3.10.0
-seaborn==0.13.2
-ydata-profiling==4.18.4
+matplotlib>=3.10,<3.11
 streamlit==1.68.0
-ipykernel==7.4.0
-nbconvert==7.17.2
-setuptools==80.10.2
+
+# Dependencies for running the notebook on Python 3.12.
+seaborn==0.13.2; python_version < "3.14"
+ydata-profiling==4.18.4; python_version < "3.14"
+ipykernel==7.4.0; python_version < "3.14"
+nbconvert==7.17.2; python_version < "3.14"
+setuptools==80.10.2; python_version < "3.14"
